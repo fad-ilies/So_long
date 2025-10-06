@@ -1,0 +1,41 @@
+111111
+1PC0E1
+111111
+
+(map jouable)
+
+111111
+1PCCE1
+100001
+111111
+
+(map jouable)
+
+111111
+1PCCE1
+1P0001
+111111
+
+(duplicata de starting position)
+
+111111
+1P00E1
+1000E1
+111111
+
+(map qui marche avec ou sans collectible et double exit)
+
+
+111111
+1P00E1
+10PC01
+
+pas de wall autour plus 2 player
+
+111111
+1P01E1
+10C01
+111111
+
+carte pas rectangulaire
+gestion de walls
